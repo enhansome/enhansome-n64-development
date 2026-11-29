@@ -461,11 +461,11 @@
                 "id": 697523442,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T08:51:36Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-29T10:17:26Z",
+                "open_issues": 11,
                 "owner": "gopher64",
                 "repo": "gopher64",
-                "stars": 1392,
+                "stars": 1396,
                 "topics": [
                   "emulation",
                   "emulator",
@@ -530,11 +530,11 @@
                 "id": 1442052452,
                 "language": "C",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-20T17:30:33Z",
-                "open_issues": 24,
+                "last_commit": "2026-11-29T06:29:48Z",
+                "open_issues": 18,
                 "owner": "Ch0nbo",
                 "repo": "Our64",
-                "stars": 33,
+                "stars": 34,
                 "topics": [
                   "aroma",
                   "emulation",
@@ -1837,7 +1837,7 @@
                 "open_issues": 43,
                 "owner": "ethteck",
                 "repo": "splat",
-                "stars": 385,
+                "stars": 386,
                 "topics": [
                   "decompilation",
                   "n64",
@@ -2418,7 +2418,7 @@
                     "open_issues": 29,
                     "owner": "n64decomp",
                     "repo": "sm64",
-                    "stars": 8993,
+                    "stars": 8996,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:21.320Z"
@@ -2439,7 +2439,7 @@
                     "open_issues": 75,
                     "owner": "zeldaret",
                     "repo": "oot",
-                    "stars": 5810,
+                    "stars": 5814,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:21.320Z"
@@ -2460,7 +2460,7 @@
                     "open_issues": 11,
                     "owner": "zeldaret",
                     "repo": "mm",
-                    "stars": 1802,
+                    "stars": 1803,
                     "topics": [
                       "decompilation"
                     ]
@@ -2483,7 +2483,7 @@
                     "open_issues": 35,
                     "owner": "pmret",
                     "repo": "papermario",
-                    "stars": 1635,
+                    "stars": 1636,
                     "topics": [
                       "decompilation",
                       "n64",
@@ -2724,7 +2724,7 @@
                     "id": 340927189,
                     "language": "C",
                     "license": null,
-                    "last_commit": "2026-11-26T09:20:30Z",
+                    "last_commit": "2026-11-29T20:32:58Z",
                     "open_issues": 0,
                     "owner": "zestydevy",
                     "repo": "dinosaur-planet",
@@ -3135,7 +3135,7 @@
                     "id": 276809202,
                     "language": "C",
                     "license": null,
-                    "last_commit": "2026-11-28T10:02:16Z",
+                    "last_commit": "2026-11-29T10:04:31Z",
                     "open_issues": 2,
                     "owner": "jaytheham",
                     "repo": "body-harvest-decompilation",
@@ -4505,10 +4505,10 @@
                     "language": "C++",
                     "license": "MIT",
                     "last_commit": "2026-11-25T17:22:23Z",
-                    "open_issues": 17,
+                    "open_issues": 19,
                     "owner": "HailToDodongo",
                     "repo": "pyrite64",
-                    "stars": 3306,
+                    "stars": 3308,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:21.320Z"
@@ -4529,7 +4529,7 @@
                     "open_issues": 586,
                     "owner": "ClassiCube",
                     "repo": "ClassiCube",
-                    "stars": 2101,
+                    "stars": 2103,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:21.320Z"
@@ -5885,7 +5885,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:24:02.268Z",
+    "last_updated": "2026-11-29T21:28:16.659Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Nintendo 64 development resources including toolchains, documentation, emulators, example code, and more",
