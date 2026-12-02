@@ -465,7 +465,7 @@
                 "open_issues": 14,
                 "owner": "gopher64",
                 "repo": "gopher64",
-                "stars": 1398,
+                "stars": 1400,
                 "topics": [
                   "emulation",
                   "emulator",
@@ -488,11 +488,11 @@
                 "id": 294961602,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-04T03:52:47Z",
-                "open_issues": 146,
+                "last_commit": "2026-12-01T13:47:48Z",
+                "open_issues": 144,
                 "owner": "Rosalie241",
                 "repo": "RMG",
-                "stars": 1170,
+                "stars": 1171,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:21.320Z"
@@ -531,10 +531,10 @@
                 "language": "C",
                 "license": "GPL-2.0",
                 "last_commit": "2026-11-29T06:29:48Z",
-                "open_issues": 22,
+                "open_issues": 23,
                 "owner": "Ch0nbo",
                 "repo": "Our64",
-                "stars": 38,
+                "stars": 39,
                 "topics": [
                   "aroma",
                   "emulation",
@@ -978,11 +978,11 @@
                 "id": 601806108,
                 "language": "C",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-27T22:48:29Z",
-                "open_issues": 55,
+                "last_commit": "2026-12-01T23:39:54Z",
+                "open_issues": 54,
                 "owner": "n64brew",
                 "repo": "N64FlashcartMenu",
-                "stars": 503,
+                "stars": 504,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:13:21.320Z"
@@ -1008,7 +1008,7 @@
                     "id": 390460421,
                     "language": "Python",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-27T15:02:03Z",
+                    "last_commit": "2026-12-02T07:03:42Z",
                     "open_issues": 87,
                     "owner": "Fast-64",
                     "repo": "fast64",
@@ -2221,7 +2221,7 @@
                 "id": 325400721,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-11-30T17:16:09Z",
+                "last_commit": "2026-12-01T21:08:41Z",
                 "open_issues": 1,
                 "owner": "matthewcpp",
                 "repo": "framework64",
@@ -2436,10 +2436,10 @@
                     "language": "C",
                     "license": null,
                     "last_commit": "2026-11-30T06:23:41Z",
-                    "open_issues": 64,
+                    "open_issues": 65,
                     "owner": "zeldaret",
                     "repo": "oot",
-                    "stars": 5817,
+                    "stars": 5818,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:21.320Z"
@@ -2457,10 +2457,10 @@
                     "language": "C",
                     "license": null,
                     "last_commit": "2026-11-27T23:33:56Z",
-                    "open_issues": 11,
+                    "open_issues": 12,
                     "owner": "zeldaret",
                     "repo": "mm",
-                    "stars": 1805,
+                    "stars": 1806,
                     "topics": [
                       "decompilation"
                     ]
@@ -2483,7 +2483,7 @@
                     "open_issues": 35,
                     "owner": "pmret",
                     "repo": "papermario",
-                    "stars": 1636,
+                    "stars": 1635,
                     "topics": [
                       "decompilation",
                       "n64",
@@ -2510,7 +2510,7 @@
                     "open_issues": 37,
                     "owner": "n64decomp",
                     "repo": "mk64",
-                    "stars": 1323,
+                    "stars": 1322,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:21.320Z"
@@ -2573,7 +2573,7 @@
                     "open_issues": 6,
                     "owner": "zeldaret",
                     "repo": "af",
-                    "stars": 303,
+                    "stars": 302,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:21.320Z"
@@ -2714,27 +2714,6 @@
                 },
                 {
                   "node_type": "item",
-                  "title": "Dinosaur Planet",
-                  "description": "An in-progress decompilation of Dinosaur Planet",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "A WIP decompilation of Dinosaur Planet for the Nintendo 64",
-                    "homepage": null,
-                    "id": 340927189,
-                    "language": "C",
-                    "license": null,
-                    "last_commit": "2026-11-29T20:32:58Z",
-                    "open_issues": 1,
-                    "owner": "zestydevy",
-                    "repo": "dinosaur-planet",
-                    "stars": 217,
-                    "topics": []
-                  },
-                  "first_seen": "2026-08-28T23:13:21.320Z"
-                },
-                {
-                  "node_type": "item",
                   "title": "Pokémon Stadium",
                   "description": "An in-progress decompilation of Pokémon Stadium",
                   "children": [],
@@ -2757,6 +2736,27 @@
                       "pokemon",
                       "reverse-engineering"
                     ]
+                  },
+                  "first_seen": "2026-08-28T23:13:21.320Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "Dinosaur Planet",
+                  "description": "An in-progress decompilation of Dinosaur Planet",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "A WIP decompilation of Dinosaur Planet for the Nintendo 64",
+                    "homepage": null,
+                    "id": 340927189,
+                    "language": "C",
+                    "license": null,
+                    "last_commit": "2026-12-02T00:07:31Z",
+                    "open_issues": 1,
+                    "owner": "zestydevy",
+                    "repo": "dinosaur-planet",
+                    "stars": 216,
+                    "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:21.320Z"
                 },
@@ -2843,7 +2843,7 @@
                     "id": 749426781,
                     "language": "Assembly",
                     "license": null,
-                    "last_commit": "2026-12-01T01:42:34Z",
+                    "last_commit": "2026-12-01T18:53:33Z",
                     "open_issues": 0,
                     "owner": "LLONSIT",
                     "repo": "Wave-Race-64",
@@ -2871,7 +2871,7 @@
                     "open_issues": 3,
                     "owner": "inspectredc",
                     "repo": "fzerox",
-                    "stars": 111,
+                    "stars": 110,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:21.320Z"
@@ -3135,8 +3135,8 @@
                     "id": 276809202,
                     "language": "C",
                     "license": null,
-                    "last_commit": "2026-12-01T02:46:24Z",
-                    "open_issues": 2,
+                    "last_commit": "2026-12-02T04:23:59Z",
+                    "open_issues": 3,
                     "owner": "jaytheham",
                     "repo": "body-harvest-decompilation",
                     "stars": 47,
@@ -3375,8 +3375,8 @@
                     "id": 690450023,
                     "language": "C",
                     "license": "MIT",
-                    "last_commit": "2026-11-30T15:59:03Z",
-                    "open_issues": 3,
+                    "last_commit": "2026-12-01T23:09:21Z",
+                    "open_issues": 1,
                     "owner": "monde-lointain",
                     "repo": "mariogolf64",
                     "stars": 30,
@@ -3631,7 +3631,7 @@
                     "id": 816042765,
                     "language": "C",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-25T17:26:21Z",
+                    "last_commit": "2026-12-01T15:42:40Z",
                     "open_issues": 0,
                     "owner": "adipocira",
                     "repo": "doraemon1",
@@ -4525,11 +4525,11 @@
                     "id": 28119786,
                     "language": "C",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-30T20:46:34Z",
+                    "last_commit": "2026-12-01T08:07:57Z",
                     "open_issues": 585,
                     "owner": "ClassiCube",
                     "repo": "ClassiCube",
-                    "stars": 2103,
+                    "stars": 2104,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:13:21.320Z"
@@ -5885,7 +5885,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:15:32.416Z",
+    "last_updated": "2026-12-02T11:59:36.157Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Nintendo 64 development resources including toolchains, documentation, emulators, example code, and more",
